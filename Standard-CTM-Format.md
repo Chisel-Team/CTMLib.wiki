@@ -1,10 +1,12 @@
-CTMLib offers a modern modding convenience where players no longer have to slave their time away creating 47 unique textures for each connection formation. 
+The standard CTM format is what is used when extending the [Default Implementations](#TODO). It allows all 47 potential CTM combinations to be done via only two textures.
 
 # Texture Format
 
-Standard procedures for creating CTM files is rather simple once understood. All is needed are two files, which one of the contains 4 textures within. 
+Standard procedures for creating CTM files is rather simple once understood. All is needed are two files, one of which the contains 4 "sub"-textures.
 
-![2015-07-28_16 47 35](https://dl.dropboxusercontent.com/s/22jze3ftjo7567t/ExampleCTMLib.jpg)
+<p align="center">
+  <img src="https://dl.dropboxusercontent.com/s/22jze3ftjo7567t/ExampleCTMLib.jpg"/>
+</p>
 
 The first file is a single standard texture, the texture of the block when it has no connections. The second file contains four textures of varying connection types.
 
@@ -35,3 +37,5 @@ The bottom right texture is for connections on top, right, bottom, and left. It'
 The top left texture is for connections on all 8 spaces. It's what the texture looks in the center of a 3x3 block formation.
 
 ![ExampleCTMA.jpg](https://dl.dropboxusercontent.com/s/b73exaysg3wfun2/ExampleCTMA.jpg)
+
+Using these 2 (or technically 5) textures, CTMLib can assemble any possible combination of connections.
