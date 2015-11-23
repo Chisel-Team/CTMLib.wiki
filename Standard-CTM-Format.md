@@ -12,11 +12,11 @@ The first file is a single standard texture, the texture of the block when it ha
 
 Examples:
 
-ExhaustPlating.png
+## ExhaustPlating.png
 
 ![ExhaustPlating.png](https://dl.dropboxusercontent.com/s/9rcq7f7j53kiuep/ExampleExhaustPlating.jpg)
 
-ExhaustPlating-ctm.png
+## ExhaustPlating-ctm.png
 
 ![ExhaustPlating-ctm.png](https://dl.dropboxusercontent.com/s/ctpyivcmxr7miuc/ExampleExhaustPlating-ctm.jpg)
 
